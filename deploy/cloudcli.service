@@ -1,0 +1,11 @@
+[Unit]
+Description=CloudCLI web portal for Claude Code (built from ~/dev/cloudcli fork)
+After=network-online.target
+
+[Service]
+ExecStart=%h/dev/cloudcli/deploy/run.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
